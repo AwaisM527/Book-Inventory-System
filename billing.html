@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Billing</title>
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<h2>THE ARQAM SCHOOL BOOKS MANAGEMENT SYSTEM</h2>
+
+<label>Select Class:</label>
+<select id="classSelect" onchange="loadBooks()">
+    <option value="">Select Class</option>
+    <option value="Pre-Nursery">Pre-Nursery</option>
+    <option value="Nursery">Nursery</option>
+    <option value="Prep">Prep</option>
+    <option value="class1">Class 1</option>
+    <option value="class2">Class 2</option>
+    <option value="class3">Class 3</option>
+    <option value="class4">Class 4</option>
+    <option value="class5">Class 5</option>
+    <option value="class6">Class 6</option>
+    <option value="class7">Class 7</option>
+</select>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Book Name</th>
+            <th>Price</th>
+            <th>Stock</th>
+            <th>Buy</th>
+        </tr>
+    </thead>
+    <tbody id="bookList"></tbody>
+</table>
+
+<hr>
+
+<h3>Customer Bill</h3>
+<p>Date: <script>document.write(new Date().toLocaleDateString())</script></p>
+
+<table id="billTable">
+    <thead>
+        <tr>
+            <th>Class</th>
+            <th>Book</th>
+            <th>Qty</th>
+            <th>Price</th>
+            <th>Total</th>
+        </tr>
+    </thead>
+    <tbody id="billArea"></tbody>
+</table>
+
+<h3 id="grandTotal"></h3>
+<h3 id="classStockValue"></h3>
+<h4 id="stockValue"></h4>
+
+
+<button onclick="saveBill()">Save Bill</button>
+<button onclick="printInvoice()">Print Invoice</button>
+<button onclick="window.print()">Save as PDF</button>
+
+<script src="../assets/script.js"></script>
+</body>
+</html>

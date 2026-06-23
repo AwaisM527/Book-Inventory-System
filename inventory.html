@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Inventory</title>
+    <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+
+<h2>THE ARQAM SCHOOL BOOKS MANAGEMENT SYSTEM – Inventory</h2>
+
+<h3>Increase / Decrease Stock</h3>
+
+<label>Class:</label>
+<select id="invClass">
+    <option value="">Select Class</option>
+    <option value="PreNursery">Pre Nursery</option>
+    <option value="Nursery">Nursery</option>
+    <option value="Prep">Prep</option>
+    <option value="class1">Class 1</option>
+    <option value="class2">Class 2</option>
+    <option value="class3">Class 3</option>
+    <option value="class4">Class 4</option>
+    <option value="class5">Class 5</option>
+    <option value="class6">Class 6</option>
+    <option value="class7">Class 7</option>
+</select>
+
+<br><br>
+
+<label>Book ID:</label>
+<input type="number" id="invBookId">
+
+<br><br>
+
+<label>Quantity:</label>
+<input type="number" id="invQty" min="1">
+
+<br><br>
+
+<button onclick="increaseStock()">Increase Stock</button>
+<button onclick="decreaseStock()">Decrease Stock</button>
+
+<hr>
+
+<h3>Inventory Status</h3>
+<table border="1">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Book</th>
+            <th>Class</th>
+            <th>Price</th>
+            <th>Stock</th>
+        </tr>
+    </thead>
+    <tbody id="inventoryTable"></tbody>
+</table>
+
+<hr>
+
+<h3>Sales Reports</h3>
+
+<br><br>
+<button onclick="location.href='billing.html'">Go to Billing</button>
+<button onclick="showInventoryDailyReport()">Daily Sales Report</button>
+<button onclick="showInventoryMonthlyReport()">Monthly Sales Report</button>
+
+
+<script src="../assets/script.js"></script>
+</body>
+</html>
